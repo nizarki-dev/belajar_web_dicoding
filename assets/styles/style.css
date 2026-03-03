@@ -1,0 +1,72 @@
+body {
+  font-family: "Quicksand", sans-serif;
+}
+
+header {
+  text-align: center;
+  padding-top: 70px;
+  background-color: #00a2c6;
+}
+
+h1{
+  /* text-align: center; */
+  text-decoration: underline;
+  text-shadow: 2px 2px 0px gray;
+}
+
+header > p::first-letter {
+  font-size: 32px;
+  font-weight: bold;
+  color: blue;
+}
+
+nav {
+  background-color: #f0f0f0;
+  padding: 1px;
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  /* background-color: aqua; */
+  color: #000;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+a:hover {
+  color: blue;
+  font-weight: bold;
+}
+
+p {
+  text-indent: 2em;
+}
+
+main {
+  padding: 5px;
+  box-shadow: black;
+}
+ 
+h2, h3 {
+  color: #00a2c6;
+}
+
+.container {
+  display: flex;
+}
+
+footer {
+  background-color: #00a2c6;
+}
+
+footer .hakCipta {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
